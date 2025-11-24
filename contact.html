@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — HERMANN TECH </title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">HERMANN TECH</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="button">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <label>
+        Your name
+        <input type="text" id="name" required />
+      </label>
+      <label>
+        Email
+        <input type="email" id="email" required />
+      </label>
+      <label>
+        Message
+        <textarea id="message" rows="5" required></textarea>
+      </label>
+      <button type="submit">Send</button>
+    </form>
+    <p id="contactResult"></p>
+    <section class="contact-details">
+    <h2>Contact the Engineer</h2>
+
+    <p>You can reach the engineer who designed this website through the following channels:</p>
+
+    <div class="contact-box">
+        <p><strong>Email:</strong> <a href="mailto:onanahermann3@gmail.com">youremail@example.com</a></p>
+        <p><strong>WhatsApp:</strong> 
+            <a href="https://wa.me/237675992778" target="_blank">Chat on WhatsApp</a>
+        </p>
+    </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year3"></span> HERMANN TECH </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
